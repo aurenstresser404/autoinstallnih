@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test</title>
+<style>
+  body {
+    background: #0f0c29;
+    color: #e0e0e0;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  h1 {
+    color: #00f5a0;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+  #teks {
+    font-size: 1.2rem;
+    padding: 20px 30px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    text-align: center;
+    min-width: 260px;
+    margin-bottom: 20px;
+  }
+  button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00f5a0, #00d9f5);
+    color: #001a12;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  button:active {
+    transform: scale(0.97);
+  }
+</style>
+</head>
+<body>
+  <h1>🧪 Web Test</h1>
+  <div id="teks">Tekan tombol di bawah</div>
+  <button onclick="test()">TEST</button>
+
+<script>
+  function test() {
+    document.getElementById('teks').textContent = 'SILAHKAN TEST UNTUK LU KACUNG';
+  }
+</script>
+</body>
+</html>
